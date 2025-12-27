@@ -1,0 +1,122 @@
+/* =========================
+   MAIN PAGE CONTAINER
+========================= */
+.donate_container {
+  width: 100%;
+  min-height: 80vh;
+  background-color: #707b86;
+
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* =========================
+   DONATE BOX (ONE BOX)
+========================= */
+.donate {
+  background:rosybrown;
+  width: 100%;
+  max-width: 900px;
+
+  padding: 30px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   HEADING
+========================= */
+.donate h2 {
+  font-size: 26px;
+  color:white;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   TEXT
+========================= */
+.donate p {
+  font-size: 18px;
+  line-height: 1.7;
+  color:white;
+  margin-bottom: 15px;
+  max-width: 800px;
+}
+
+/* =========================
+   QR IMAGE
+========================= */
+.donate img {
+  margin-top: 20px;
+  width: 400px;
+  height: 400px;
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* 📱 Mobile */
+@media (max-width: 576px) {
+  .donate {
+    padding: 20px;
+  }
+
+  .donate h2 {
+    font-size: 20px;
+  }
+
+  .donate p {
+    font-size: 14px;
+  }
+
+  .donate img {
+    width: 150px;
+  }
+}
+
+/* 📲 Tablet */
+@media (min-width: 577px) and (max-width: 768px) {
+  .donate h2 {
+    font-size: 22px;
+  }
+
+  .donate img {
+    width: 180px;
+  }
+}
+
+/* 💻 Laptop */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .donate h2 {
+    font-size: 24px;
+  }
+
+  .donate img {
+    width: 220px;
+  }
+}
+
+/* 🖥 Desktop */
+@media (min-width: 1025px) {
+  .donate h2 {
+    font-size: 28px;
+  }
+
+  .donate img {
+    width: 260px;
+  }
+}
